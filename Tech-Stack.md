@@ -1,7 +1,7 @@
-Frontend: React (JavaScript)
+- Frontend: React (JavaScript)
 
-Backend: FastAPI (Python)
+- Backend: FastAPI (Python)
 
-Database: PostgreSQL
+- Database: PostgreSQL
 
-Hosting: Vercel (Frontend) & Render (Backend)
+- Hosting: Vercel (Frontend) & Render (Backend)
