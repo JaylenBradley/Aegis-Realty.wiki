@@ -1,1 +1,1 @@
-/Database-Debugging
+[Database Debugging](/Database-Debugging)
