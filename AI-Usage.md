@@ -1,1 +1,1 @@
-[Database Debugging](/Database-Debugging)
+[Database Debugging](https://github.com/CSC4790-Fall2025-Org/Aegis-Realty/wiki/Database-Debugging)
