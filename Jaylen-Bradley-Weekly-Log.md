@@ -10,6 +10,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/8/25 | Pushed initialized project to github                       | IC/OC   | 20 |
 |3| 9/14/25 | Worked on project slides                    | OC   | 45 |
 |4| 9/20/25 | Finished backend initialization and got backend functioning                    | OC   | 60 |
-|4| 9/21/25 | Implemented user backend files as well as token authentication                    | OC   | 60 |
+|4| 9/21/25 | Implemented user backend files as well as token authentication                    | IC   | 60 |
+|5| 9/22/25 | Started work on gemini api interaction and prompt                    | IC   | 50 |
+|5| 9/24/25 | Finished gemini api interaction including prompt and client file                   | IC   | 50 |
+|5| 9/26/25 | Figured out data to be used by the api and how to store it                   | OC   | 60 |
+|5| 9/28/25 | Implemented rentcast api interaction, data loading script & custom calculations                    | OC   | 120 |
+
 
 
