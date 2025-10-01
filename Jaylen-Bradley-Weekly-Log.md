@@ -14,7 +14,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/22/25 | Started work on gemini api interaction and prompt                    | IC   | 50 |
 |5| 9/24/25 | Finished gemini api interaction including prompt and client file                   | IC   | 50 |
 |5| 9/26/25 | Figured out data to be used by the api and how to store it                   | OC   | 60 |
-|5| 9/28/25 | Implemented rentcast api interaction, data loading script & custom calculations                    | OC   | 120 |
+|5| 9/28/25 | Implemented Rentcast api interaction, data loading script & custom calculations                    | OC   | 120 |
+|5| 9/29/25 | Discussed database schema revisions and necessary changes based on Rentcastapi                   | IC   | 50 |
+|5| 10/1/25 | Worked on frontend                   | IC   | 50 |
+|5| 10/3/25 |                    | IC   | 50 |
+
 
 
 
