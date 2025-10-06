@@ -8,3 +8,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/7/25 | worked on kanban and planned task delegation (edited tickets)                | IC      | 15 |
 |2| 9/8/25 | Reworked tickets with labels                       | IC/OC   | 20 |
 |2| 9/14/25 | Created process flowchart, worked on slides, user story and shallow trench deliberation                      | OC   | 110|
+|5| 9/22/25 | Worked on Backend API Endpoints for User | IC | 50 |
+|5| 9/24/25 | Retrieved Keys and created .env for demo production | IC | 30
+|5| 9/26/25 | Worked on Data Format for and worked to integrate with other function file types | OC | 65|
+|5| 9/29/25 | Discussed database schema revisions and necessary changes based on Rentcast | IC | 50
+|5| 10/2/25 | Finalized JSON Data Format and integrated with other file types | OC | 70 |
+|5| 10/5/25 | Created new branch and fixed nested file folders | OC | 55 | 
+|5| 10/5/25 | Worked on Release 2 Presentation and Live Demo | OC | 60 |
