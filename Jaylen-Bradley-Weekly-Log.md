@@ -17,7 +17,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/28/25 | Implemented Rentcast api interaction, data loading script & custom calculations                    | OC   | 120 |
 |5| 9/29/25 | Discussed database schema revisions and necessary changes based on Rentcastapi                   | IC   | 50 |
 |5| 10/1/25 | Worked on frontend                   | IC   | 50 |
-|5| 10/5/25 | Developed frontend further and connected to backend                   | OC   | 120 |
+|5| 10/5/25 | Developed frontend further and connected to backend, performed ETL on Rentcast data to load it into database                   | OC   | 240 |
 
 
 
