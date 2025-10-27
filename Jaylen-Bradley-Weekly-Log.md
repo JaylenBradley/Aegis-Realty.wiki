@@ -15,9 +15,14 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/24/25 | Finished gemini api interaction including prompt and client file                   | IC   | 50 |
 |5| 9/26/25 | Figured out data to be used by the api and how to store it                   | OC   | 60 |
 |5| 9/28/25 | Implemented Rentcast api interaction, data loading script & custom calculations                    | OC   | 120 |
-|5| 9/29/25 | Discussed database schema revisions and necessary changes based on Rentcastapi                   | IC   | 50 |
-|5| 10/1/25 | Worked on frontend                   | IC   | 50 |
-|5| 10/5/25 | Developed frontend further and connected to backend, performed ETL on Rentcast data to load it into database                   | OC   | 300 |
+|6| 9/29/25 | Discussed database schema revisions and necessary changes based on RentCast API                   | IC   | 50 |
+|6| 10/1/25 | Worked on frontend                   | IC   | 50 |
+|6| 10/5/25 | Developed frontend further and connected to backend, performed ETL on RentCast data to load it into database                   | OC   | 300 |
+|8| 10/20/25 | Frontend work (auth, toast, light/dark mode)                  | IC   | 50 |
+|8| 10/22/25 | Frontend work (auth, toast, light/dark mode)               | IC   | 50 |
+|8| 10/24/25 | Frontend work (auth, toast, light/dark mode)                   | IC   | 50 |
+
+
 
 
 
