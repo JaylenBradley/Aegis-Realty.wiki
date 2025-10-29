@@ -1,2 +1,3 @@
 |Scenario||Result|
+---------
 |x||y|
