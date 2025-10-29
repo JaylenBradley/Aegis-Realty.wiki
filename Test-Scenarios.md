@@ -1,3 +1,3 @@
-|Scenario||Result|
+Scenario | Result | 
 | ------------- | ------------- |
-|x | y|
+| test | res  | 
