@@ -1,3 +1,3 @@
 Date | Tester | Background | Feature Tested | Experience | Result |
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
-| 8/25/25 | name  | bg  | properties | good  | res |
+| 10/28/25 | Julia  | Non-Technical/Business  | home page & properties | okay/good  | res |
