@@ -1,3 +1,3 @@
-Date | Tester | Background | Experience | Result |
+Date | Tester | Background | Feature Tested | Experience | Result |
 | ------------- | ------------- | ------------- |------------- | ------------- |
-| 8/25/25 | name  | bg  | ex  | res |
+| 8/25/25 | name  | bg  | properties | good  | res |
