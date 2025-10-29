@@ -22,6 +22,11 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/22/25 | Frontend work (auth, toast, light/dark mode)               | IC   | 50 |
 |8| 10/24/25 | Frontend work (auth, toast, light/dark mode)                   | IC   | 50 |
 |9| 10/27/25 | Finished light/dark mode implementation and refactored header component                  | IC   | 50 |
+|9| 10/28/25 | Performed testing and made general notes of performance                  | OC   | 40 |
+|9| 10/29/25 | Logged test results in wiki                 | IC   | 50 |
+
+
+
 
 
 
