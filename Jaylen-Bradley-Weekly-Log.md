@@ -24,13 +24,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/27/25 | Finished light/dark mode implementation and refactored header component                  | IC   | 50 |
 |9| 10/28/25 | Performed testing and made general notes of performance & worked with an alpha tester                 | OC   | 50 |
 |9| 10/29/25 | Logged test results in wiki                 | IC   | 50 |
-
-
-
-
-
-
-
-
-
-
+|9| 10/31/25 | Updated alpha test results in wiki & worked on frontend               | IC   | 50 |
