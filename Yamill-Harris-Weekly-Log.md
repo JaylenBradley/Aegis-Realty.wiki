@@ -18,4 +18,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |7| 10/16/25 | Worked on Sign Up for Aegis (Now first has a sign up page then upon sample sign up redirects you to home | OC | 45 |
 |7| 10/17/25 | Handled user authentication using Firebase. Implemented helper functions for signing up and to retrieve Firebase ID token | OC|  40 |
 |10| 11/3/25 | Display comprehensive report data from the backend in the Main Application UI. | OC | 50 | 
-|10| 11/4/25 | implemented a complete property analysis UI and added PropertyAnalysisPage.jsx with PropertySearchForm.jsx and AnalysisReportDisplay.jsx verified with a successful build. | 
+|10| 11/4/25 | implemented a complete property analysis UI and added PropertyAnalysisPage.jsx with PropertySearchForm.jsx and AnalysisReportDisplay.jsx | OC | 75 | 
