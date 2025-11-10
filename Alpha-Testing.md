@@ -1,3 +1,3 @@
-Date | Tester | Background | Feature Tested | Experience | Result |
-| ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
-| 10/28/25 | Julia  | Non-Technical/Business  | Home page & properties | Okay/good  | Tester had a smooth experience and seemed to enjoy using the app, a requested feature was being able to see the details of the property, ability to use the analysis feature, and favorite certain properties for quicker search |
+Date | Tester | Background | Feature(s) Tested | Duration | Experience | Result |
+| ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
+| 10/28/25 | Julia  | Junior non-technical/business student at Villanova  | Home page & properties | ~10 minutes | Okay/smooth  | Tester had a smooth experience and seemed to enjoy using the app, a requested feature was being able to see the details of the property, ability to use the analysis feature, and favorite certain properties for quicker search |
