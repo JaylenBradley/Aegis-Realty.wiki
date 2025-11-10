@@ -1,3 +1,3 @@
 Date | Tester | Background | Feature Tested | Experience | Result |
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
-| 10/28/25 | Julia  | Non-Technical/Business  | home page & properties | okay/good  | - h - j |
+| 10/28/25 | Julia  | Non-Technical/Business  | home page & properties | okay/good  | tester had a smooth experience and seemed to enjoy using the app, a requested feature was being able to see the details of the property, ability to use the analysis feature, and favorite certain properties for quicker search |
