@@ -1,3 +1,4 @@
 Date | Tester | Background | Feature(s) Tested | Duration | Experience | Result |
 | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
 | 10/28/25 | Julia  | Junior non-technical/business student at Villanova  | Home page & properties | ~10 minutes | Okay/smooth  | Tester had a smooth experience and seemed to enjoy using the app, a requested feature was being able to see the details of the property, ability to use the analysis feature, and favorite certain properties for quicker search |
+| 11/11/25 | Noah  | Junior semi-technical/computer engineering student at Villanova  | Home page & properties | ~15 minutes | Okay/smooth  | Tester had a good experience with the app, a requested feature was being able to see the details of the property and more information in general, also requested the ability to create a user profile|
