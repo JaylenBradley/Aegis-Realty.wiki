@@ -25,3 +25,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/28/25 | Performed testing and made general notes of performance & worked with an alpha tester                 | OC   | 50 |
 |9| 10/29/25 | Logged test results in wiki                 | IC   | 50 |
 |9| 10/31/25 | Updated alpha test results in wiki & worked on frontend               | IC   | 50 |
+|10| 11/10/25 | Polished frontend with protected routes and toast              | IC   | 50 |
+|10| 11/12/25 | Finished implementing protected routes and fixed alert error               | IC   | 50 |
+|10| 11/14/25 | Implemented pictures for properties               | IC   | 50 |
