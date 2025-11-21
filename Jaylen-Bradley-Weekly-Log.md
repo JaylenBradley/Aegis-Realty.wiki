@@ -28,6 +28,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/10/25 | Polished frontend with protected routes and toast              | IC   | 50 |
 |10| 11/12/25 | Finished implementing protected routes and fixed alert error               | IC   | 50 |
 |10| 11/14/25 | Implemented pictures for properties               | IC   | 50 |
-|11| 11/15/25 | Finished implementing pictures for properties | OC | | 20 |
+|11| 11/15/25 | Finished implementing pictures for properties | OC | 20 |
 |12| 11/19 | Re-evaluated tickets | IC | 50 |
 |12| 11/21 |
