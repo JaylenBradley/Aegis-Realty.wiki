@@ -1,5 +1,5 @@
 Test | Scenario | 10/28/25 | 11/10/25 | 12/1/25
-| ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1 | Loading the application (just making sure it renders and shows home page | pass | pass | pass |
 | 2 | Loading properties on property page | pass | pass | pass | 
 | 3 | API calls to backend from frontend (used DevTools) | pass | pass | pass |
