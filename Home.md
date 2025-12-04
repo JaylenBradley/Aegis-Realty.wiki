@@ -91,7 +91,7 @@ The hardest part of this project was obtaining the data for the properties. Many
 ```
 
 ```python
-    def create_property_from_api_data(self, prop_data: dict, db: Session) -> Optional[Property]:
+   def create_property_from_api_data(self, prop_data: dict, db: Session) -> Optional[Property]:
         try:
             last_sale_date = None
             if prop_data.get("lastSaleDate"):
