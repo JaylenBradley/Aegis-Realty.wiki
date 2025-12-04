@@ -256,12 +256,3 @@ Are there any additional topics you recommend for inclusion in the course:
 
 ## 9.3 Advice
 Think of a project you will **enjoy** working on. People can get lost in trying to create a startup-level project and something that complex/involved may not be enjoyable. It's important to have good, well thought out projects, but it's also important to have fun working on it. Try to balance both and take the time to learn what your code does rather than solely relying on AI to make your project for you
-
-
-[AI Usage](https://github.com/JaylenBradley/Aegis-Realty/wiki/AI-Usage)
-[Feasibility and Project Plan Evaluation](https://github.com/JaylenBradley/Aegis-Realty/wiki/Feasibility-and-Project-Plan-Evaluation)
-
-
-[Page Evidence](https://github.com/JaylenBradley/Aegis-Realty/wiki/Page-Evidence)
-[Process Diagram](https://github.com/JaylenBradley/Aegis-Realty/wiki/Process-Diagram)
-[Scope](https://github.com/JaylenBradley/Aegis-Realty/wiki/Scope)
