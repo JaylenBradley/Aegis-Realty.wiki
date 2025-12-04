@@ -215,6 +215,11 @@ The hardest part of this project was obtaining the data for the properties. Many
 ```
 
 ## 6.4 User Interface
+<img width="1668" height="993" alt="Screenshot 2025-12-04 at 1 52 00 PM" src="https://github.com/user-attachments/assets/7b68dc3b-96fb-4464-a439-4f18baf57c8b" />
+
+<img width="1669" height="995" alt="Screenshot 2025-12-04 at 1 58 09 PM" src="https://github.com/user-attachments/assets/70f338c1-e72e-4c59-bd5f-80a21232e09a" />
+
+<img width="1669" height="992" alt="Screenshot 2025-12-04 at 1 55 33 PM" src="https://github.com/user-attachments/assets/61c15c6a-cdd0-4662-a691-31ee4b0c0236" />
 
 # 7. Testing
 ## 7.1 Test Scenarios
