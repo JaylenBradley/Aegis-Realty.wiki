@@ -13,7 +13,7 @@
 
 ## 1.5 FinalDemo Video
 
-## 2. Requirements
+# 2. Requirements
 ## 2.1 Key User Stories
 
 ## 2.2 Requirements Analysis Artifact
