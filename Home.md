@@ -1,4 +1,5 @@
-Welcome to the Aegis-Realty wiki!
+# 1. Final Artifacts
+
 [Abstract](https://github.com/JaylenBradley/Aegis-Realty/wiki/Abstract)
 [AI Usage](https://github.com/JaylenBradley/Aegis-Realty/wiki/AI-Usage)
 [Alpha Testing](https://github.com/JaylenBradley/Aegis-Realty/wiki/Alpha-Testing)
