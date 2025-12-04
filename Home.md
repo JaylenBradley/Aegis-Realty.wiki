@@ -64,11 +64,12 @@ What topics were most useful for your senior project:
 * Platform Based Computing (frontend development)
 * Principles of Database Systems (database management)
 * Software Engineering (Agile development & project planning)
+
 Are there any additional topics you recommend for inclusion in the course:
 * Learning how to build and connect to an API (backend development)
 
 ## 9.3 Advice
-
+Think of a project you will **enjoy** working on. People can get lost in trying to create a startup-level project and something that complex/involved may not be enjoyable. It's important to have good, well thought out projects, but it's also important to have fun working on it. Try to balance both and take the time to learn what your code does rather than solely relying on AI to make your project for you
 
 
 [AI Usage](https://github.com/JaylenBradley/Aegis-Realty/wiki/AI-Usage)
