@@ -11,7 +11,7 @@
 ## 1.4 Project Management
 [Project Kanban Board](https://github.com/orgs/CSC4790-Fall2025-Org/projects/11)
 
-## 1.5 FinalDemo Video
+## 1.5 Final Demo Video
 
 # 2. Requirements
 ## 2.1 Key User Stories
@@ -19,6 +19,7 @@
 ## 2.2 Requirements Analysis Artifact
 
 # 3. Scope Adjustments
+We initially had two parts to our project, property analysis and property management. While we were on track to complete and implement both features, we felt that it was better to focus our efforts on just the property analysis feature (our shallow trench). This slight shift in our scope allowed us to produce a better project without feeling overly stressed or burnt out
 
 # 4. Risks
 
@@ -28,11 +29,20 @@
 ## 5.2 Design Diagram
 
 # 6. Implementation
-## 6.1 Development Enviorment
+## 6.1 Development Environment
+[Tech Stack](https://github.com/JaylenBradley/Aegis-Realty/wiki/Tech-Stack)
 
 ## 6.2 Implementation Challenges
+The hardest part of this project was obtaining the data for the properties. Many APIs were either paid or extremely limited in the data that they allowed us to access. To resolve this, we found the RentCast API that allowed us to access thousands of properties from all across the country. The only caveat was that some properties were missing data (like bedrooms, bathrooms, etc) but at a minimum all had addresses which was enough for our MVP. The second hardest part was loading all of the properties into our database and accessing their attributes. We solved this by creating a script to extract the data from RentCast, transforming it to match our database structure, and then finally loading it into our database
 
 ## 6.3 Code Samples
+```
+
+```
+
+```
+
+```
 
 ## 6.4 User Interface
 
@@ -76,8 +86,7 @@ Think of a project you will **enjoy** working on. People can get lost in trying 
 [AI Usage](https://github.com/JaylenBradley/Aegis-Realty/wiki/AI-Usage)
 [Feasibility and Project Plan Evaluation](https://github.com/JaylenBradley/Aegis-Realty/wiki/Feasibility-and-Project-Plan-Evaluation)
 
+
 [Page Evidence](https://github.com/JaylenBradley/Aegis-Realty/wiki/Page-Evidence)
 [Process Diagram](https://github.com/JaylenBradley/Aegis-Realty/wiki/Process-Diagram)
 [Scope](https://github.com/JaylenBradley/Aegis-Realty/wiki/Scope)
-[Tech Stack](https://github.com/JaylenBradley/Aegis-Realty/wiki/Tech-Stack)
-
