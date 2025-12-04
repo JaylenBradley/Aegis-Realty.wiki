@@ -3,10 +3,10 @@
 [Abstract](https://github.com/JaylenBradley/Aegis-Realty/wiki/Abstract)
 
 ## 1.2 Final Poster
-[Poster]()
+[Poster](https://github.com/JaylenBradley/Aegis-Realty/wiki/Poster)
 
 ## 1.3 Final Lightning Talk
-[Lightning Talk]()
+[Lightning Talk](https://github.com/JaylenBradley/Aegis-Realty/wiki/Lightning-Talk)
 
 ## 1.4 Project Management
 
