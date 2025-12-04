@@ -64,7 +64,6 @@ What topics were most useful for your senior project:
 * Platform Based Computing (frontend development)
 * Principles of Database Systems (database management)
 * Software Engineering (Agile development & project planning)
-
 Are there any additional topics you recommend for inclusion in the course:
 * Learning how to build and connect to an API (backend development)
 
