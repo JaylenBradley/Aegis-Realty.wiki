@@ -37,12 +37,21 @@
 
 # 7. Testing
 ## 7.1 Test Scenarios
+[Test Scenarios](https://github.com/JaylenBradley/Aegis-Realty/wiki/Test-Scenarios)
 
 ## 7.2 Alpha Test Results
+[Alpha Testing](https://github.com/JaylenBradley/Aegis-Realty/wiki/Alpha-Testing)
 
 ## 7.3 Known Issues
 
 # 8. Future Plans
+We want to implement two new features:
+* Document Analysis: AI-powered lease, insection, and legal document summaries with red-flag detection
+* Property Management Tools: Tenant tracking, rent payments, maintenance, and scheduling
+
+We also want to make general UI improvements to make our application more fluid
+* Making the search functionality on the home page take you directly to the properties' analysis
+* Adding an analyze button on the detailed property page 
 
 # 9. Project Retrospective
 ## 9.1 Reflection
@@ -54,12 +63,10 @@
 
 
 [AI Usage](https://github.com/JaylenBradley/Aegis-Realty/wiki/AI-Usage)
-[Alpha Testing](https://github.com/JaylenBradley/Aegis-Realty/wiki/Alpha-Testing)
 [Feasibility and Project Plan Evaluation](https://github.com/JaylenBradley/Aegis-Realty/wiki/Feasibility-and-Project-Plan-Evaluation)
 
 [Page Evidence](https://github.com/JaylenBradley/Aegis-Realty/wiki/Page-Evidence)
 [Process Diagram](https://github.com/JaylenBradley/Aegis-Realty/wiki/Process-Diagram)
 [Scope](https://github.com/JaylenBradley/Aegis-Realty/wiki/Scope)
 [Tech Stack](https://github.com/JaylenBradley/Aegis-Realty/wiki/Tech-Stack)
-[Test Scenarios](https://github.com/JaylenBradley/Aegis-Realty/wiki/Test-Scenarios)
 
