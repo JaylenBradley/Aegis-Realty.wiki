@@ -9,6 +9,7 @@
 [Lightning Talk](https://github.com/JaylenBradley/Aegis-Realty/wiki/Lightning-Talk)
 
 ## 1.4 Project Management
+[Project Kanban Board](https://github.com/orgs/CSC4790-Fall2025-Org/projects/11)
 
 ## 1.5 FinalDemo Video
 
