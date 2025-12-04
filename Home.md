@@ -36,12 +36,182 @@ We initially had two parts to our project, property analysis and property manage
 The hardest part of this project was obtaining the data for the properties. Many APIs were either paid or extremely limited in the data that they allowed us to access. To resolve this, we found the RentCast API that allowed us to access thousands of properties from all across the country. The only caveat was that some properties were missing data (like bedrooms, bathrooms, etc) but at a minimum all had addresses which was enough for our MVP. The second hardest part was loading all of the properties into our database and accessing their attributes. We solved this by creating a script to extract the data from RentCast, transforming it to match our database structure, and then finally loading it into our database
 
 ## 6.3 Code Samples
+```python
+    def fetch_random_properties(self, count: int = 100) -> list:
+        all_properties = []
+
+        batch_size = min(500, count)
+        remaining = count
+
+        while remaining > 0:
+            current_batch = min(batch_size, remaining)
+            print(f"🔍 Fetching {current_batch} properties from RentCast API...")
+
+            url = f"{self.BASE_URL}/properties/random"
+            headers = {"X-Api-Key": self.api_key}
+            params = {"limit": current_batch}
+
+            try:
+                response = requests.get(url, headers=headers, params=params, timeout=30)
+
+                print(f"Response status: {response.status_code}")
+                print(f"Response headers: {dict(response.headers)}")
+
+                if response.status_code == 401:
+                    print("Authentication failed. Check your API key.")
+                    print(f"Using API key: {self.api_key[:8]}...{self.api_key[-4:]}")
+                    return []
+
+                response.raise_for_status()
+
+                data = response.json()
+
+                if isinstance(data, list):
+                    properties = data
+                elif isinstance(data, dict) and 'properties' in data:
+                    properties = data['properties']
+                else:
+                    properties = [data] if data else []
+
+                print(f"Received {len(properties)} properties")
+                all_properties.extend(properties)
+                remaining -= len(properties)
+
+                if len(properties) < current_batch:
+                    print(f"Received fewer properties than requested, stopping")
+                    break
+
+            except requests.exceptions.RequestException as e:
+                print(f"Error fetching random properties: {str(e)}")
+                if hasattr(e, 'response') and e.response is not None:
+                    print(f"Response content: {e.response.text}")
+                break
+
+        return all_properties
 ```
 
+```python
+    def create_property_from_api_data(self, prop_data: dict, db: Session) -> Optional[Property]:
+        try:
+            last_sale_date = None
+            if prop_data.get("lastSaleDate"):
+                try:
+                    # Parse ISO date string to Python date
+                    date_str = prop_data["lastSaleDate"]
+                    if date_str.endswith('Z'):
+                        date_str = date_str[:-1]
+                    dt = datetime.fromisoformat(date_str.split('T')[0])
+                    last_sale_date = dt.date()
+                except Exception as e:
+                    print(f"Date parsing error: {e}")
+
+            property_dict = {
+                "formatted_address": prop_data.get("formattedAddress"),
+                "address_line1": prop_data.get("addressLine1"),
+                "address_line2": prop_data.get("addressLine2"),
+                "city": prop_data.get("city"),
+                "state": prop_data.get("state"),
+                "state_fips": prop_data.get("stateFips"),
+                "zip_code": prop_data.get("zipCode"),
+                "county": prop_data.get("county"),
+                "county_fips": prop_data.get("countyFips"),
+                "latitude": prop_data.get("latitude"),
+                "longitude": prop_data.get("longitude"),
+                "property_type": prop_data.get("propertyType"),
+                "bedrooms": prop_data.get("bedrooms"),
+                "bathrooms": prop_data.get("bathrooms"),
+                "square_footage": prop_data.get("squareFootage"),
+                "lot_size": prop_data.get("lotSize"),
+                "year_built": prop_data.get("yearBuilt"),
+                "assessor_id": prop_data.get("assessorID"),
+                "legal_description": prop_data.get("legalDescription"),
+                "subdivision": prop_data.get("subdivision"),
+                "zoning": prop_data.get("zoning"),
+                "last_sale_date": last_sale_date,
+                "last_sale_price": prop_data.get("lastSalePrice"),
+                "owner_occupied": prop_data.get("ownerOccupied"),
+                "features": prop_data.get("features"),
+                "hoa": prop_data.get("hoa"),
+                "owners": prop_data.get("owner"),
+                "tax_assessments": prop_data.get("taxAssessments"),
+                "property_taxes": prop_data.get("propertyTaxes"),
+                "sale_history": prop_data.get("history")
+            }
+
+            property_dict = {k: v for k, v in property_dict.items() if v is not None}
+
+            return Property(**property_dict)
+
+        except Exception as e:
+            print(f"Error creating property: {str(e)}")
+            print(f"Property data: {json.dumps(prop_data, indent=2, default=str)}")
+            return None
 ```
 
-```
+```python
+    def load_properties_to_database(self, properties: list) -> int:
+        if not properties:
+            print("No properties to load")
+            return 0
 
+        print(f"Loading {len(properties)} properties to database...")
+
+        loaded_count = 0
+
+        db = next(get_db())
+
+        try:
+            for prop_data in properties:
+                formatted_address = prop_data.get("formattedAddress")
+                if formatted_address:
+                    existing = db.query(Property).filter(
+                        Property.formatted_address == formatted_address
+                    ).first()
+
+                    if existing:
+                        print(f"Property already exists: {formatted_address}")
+                        continue
+
+                property_obj = self.create_property_from_api_data(prop_data, db)
+
+                if property_obj:
+                    try:
+                        db.add(property_obj)
+                        db.commit()
+                        loaded_count += 1
+                        print(f"Loaded property {loaded_count}: {formatted_address}")
+
+                    except Exception as e:
+                        print(f"Database error for {formatted_address}: {str(e)}")
+                        db.rollback()
+                        continue
+                else:
+                    print(f"Failed to create property object")
+
+        except Exception as e:
+            print(f"Critical error during loading: {str(e)}")
+            db.rollback()
+        finally:
+            db.close()
+
+        print(f"Successfully loaded {loaded_count} properties!")
+        return loaded_count
+
+    def run(self, mode: str = "random", count: int = 100):
+        print("Starting RentCast property loader...")
+        print(f"Mode: {mode}, Count: {count}")
+
+        if mode == "random":
+            properties = self.fetch_random_properties(count)
+
+            if properties:
+                print(f"Fetched {len(properties)} properties from API")
+                loaded = self.load_properties_to_database(properties)
+                print(f"Final result: {loaded} properties loaded successfully")
+            else:
+                print("No properties fetched from API")
+        else:
+            print(f"Unknown mode: {mode}")
 ```
 
 ## 6.4 User Interface
