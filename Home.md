@@ -55,8 +55,12 @@ We also want to make general UI improvements to make our application more fluid
 
 # 9. Project Retrospective
 ## 9.1 Reflection
+* What went well: We finished our shallow trench and achieved the core functionality we envisioned for our project
+* What could be improved for a future project: Better time allocation to certain features and prioritization of certain tasks
+* What "lessons learned" will you carry forward with you from this experience: Take the time to thoroughly hash out and plan your ideas before you code. Coding is about 20% of the work while the other 80% all about planning. Anyone can code and make a project, but not everyone can make one *well*. It's important to delegate tasks and trust your teammates to do their part
 
 ## 9.2 Curriculum
+
 
 ## 9.3 Advice
 
