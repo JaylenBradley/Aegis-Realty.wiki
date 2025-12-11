@@ -16,21 +16,7 @@
 # 2. Requirements
 ## 2.1 Key User Stories
 
-<html><head></head><body><p>GitHub Wiki is very strict about table formatting, and the issue you’re seeing happens when:</p>
-<ul>
-<li>
-<p>There is <strong>no blank line before the table</strong>, or</p>
-</li>
-<li>
-<p>The separators are formatted incorrectly, or</p>
-</li>
-<li>
-<p>There are extra spaces or pipes.</p>
-</li>
-</ul>
-<p>Here is a <strong>guaranteed-working GitHub Wiki table</strong>, tested and clean.</p>
-<p>Copy and paste <strong>exactly this</strong>, including the blank line before it:</p>
-<hr>
+
 <h2><strong>2.1 Key User Stories</strong></h2>
 
 User Story | Status
