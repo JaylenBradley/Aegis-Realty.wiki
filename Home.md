@@ -16,6 +16,23 @@
 # 2. Requirements
 ## 2.1 Key User Stories
 
+<h2 style="line-height: normal; font-size: 16px; font-weight: 600; margin: 16px 0px 8px; font-family: -apple-system, &quot;system-ui&quot;, sans-serif; color: rgb(204, 204, 204); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(31, 31, 31); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">2.1 Key User Stories</h2>
+User Story | Status
+-- | --
+As an investor, I want to search properties by address as I type, so I can quickly find targets. | Completed
+As a user, I want to view a polished property details page, so I can assess a listing efficiently. | Completed
+As a user, I want to favorite properties, so I can track and revisit them easily. | Completed
+As a user, I want a login‑first flow, so access is secured before saving favorites. | Completed
+As an analyst, I want an AI‑driven investment analysis with overrides, so I can tailor assumptions. | Completed
+As a user, I want the analysis report downloadable as PDF, so I can share it externally. | Completed
+As an investor, I want dark/light mode‑friendly analysis UI, so it’s readable in any theme. | Completed
+As a user, I want a dedicated Favorites page, so I can browse my saved properties. | Deferred
+As an analyst, I want export options (CSV), so I can model scenarios offline. | Deferred
+As an investor, I want financing/sensitivity modeling, so I can compare outcomes. | Deferred
+
+<p style="margin: 0px 0px 16px; color: rgb(204, 204, 204); font-family: -apple-system, &quot;system-ui&quot;, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(31, 31, 31); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Shallow trench (MVP) items:</p><ul style="padding-inline-start: 24px; margin-bottom: 0px; color: rgb(204, 204, 204); font-family: -apple-system, &quot;system-ui&quot;, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(31, 31, 31); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li>Search autocomplete</li><li>Polished property details page</li><li>Favorites (heart toggle)</li><li>Login‑first access</li><li>Analysis with overrides</li><li>PDF report download</li><li>Dark/light mode‑friendly analysis UI</li></ul>
+
+
 ## 2.2 Requirements Analysis Artifact
 
 # 3. Scope Adjustments
