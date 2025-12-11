@@ -33,7 +33,7 @@ As an analyst, I want export options (CSV), so I can model scenarios offline. | 
 As an investor, I want financing and sensitivity modeling, so I can compare outcomes. | Deferred
 
 
-<h3><strong>Shallow Trench (MVP) Items</strong></h3>
+<h3><strong>Shallow Trench Items</strong></h3>
 <ul>
 <li>
 <p>Search autocomplete</p>
