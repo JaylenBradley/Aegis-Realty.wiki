@@ -1,29 +1,11 @@
-Data Quality
-Some property records arrive incomplete, which can impact the accuracy of analyses.
-Mitigation: Use sensible defaults, strengthen validation, and clearly document assumptions.
-Status: Monitoring.
+<html><head></head><body>
+Issue | Description | Mitigation | Status
+-- | -- | -- | --
+Data Quality | Some property records arrive incomplete, which can affect analysis accuracy. | Use sensible defaults, strengthen validation, and document assumptions. | Monitoring
+Environment Drift | Differences in Python and venv versions have caused setup and installation problems. | Rebuild environments and add environment checks. | Complete
+External Dependencies | APIs such as RentCast and Gemini occasionally experience outages that impact core features. | Add fallbacks, retry logic, and feature flags. | Monitoring
+Auth and Security | Some actions may still occur without full authentication. | Enforce user-specific action checks. | Complete
+UX Consistency | Readability varies between themes in certain UI areas. | Standardize theme tokens and update dark-mode variants. | Complete
+Performance | Large property lists slow down with client-side filtering. | Add pagination, move filters server-side, and apply debouncing. | Acceptable
 
-Environment Drift
-Differences in Python/venv versions continue to cause setup and installation issues.
-Mitigation: Rebuild environments, and add environment checks.
-Status: Complete
-
-External Dependencies
-APIs such as RentCast and Gemini occasionally experience outages that affect core features.
-Mitigation: Implement fallbacks, retry logic, and feature flags.
-Status: Monitoring
-
-Auth & Security
-A few actions  may still occur without full authentication.
-Mitigation: Enforce only user-specific actions.
-Status: Complete.
-
-UX Consistency
-Readability varies between light and dark mode in certain areas.
-Mitigation: Standardize theme tokens and apply updated dark-mode variants.
-Status: Complete.
-
-Performance
-Large property lists slow down when relying on client-side filtering.
-Mitigation: Add pagination, move filters server-side, and apply debouncing.
-Status: Acceptable
+</body></html>
