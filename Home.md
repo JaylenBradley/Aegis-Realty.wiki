@@ -58,7 +58,6 @@ As an investor, I want financing and sensitivity modeling, so I can compare outc
 </li>
 </ul>
 <hr>
-<p>If you want it even cleaner, I can condense it or add “<em>Shallow Trench</em>” tags inside the table.</p></body></html>
 
 
 ## 2.2 Requirements Analysis Artifact
