@@ -19,8 +19,6 @@ https://villanova-my.sharepoint.com/:f:/r/personal/koberm01_villanova_edu/Docume
 ## 2.1 Key User Stories
 
 
-<h2><strong>2.1 Key User Stories</strong></h2>
-
 User Story | Status
 -- | --
 As an investor, I want to search properties by address as I type, so I can quickly find targets. | Completed
