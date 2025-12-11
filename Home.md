@@ -28,6 +28,9 @@ We initially had two parts to our project, property analysis and property manage
 
 ## 5.2 Design Diagram
 
+[Aegis Realty.pdf](https://github.com/user-attachments/files/24092878/Aegis.Realty.pdf)
+
+
 # 6. Implementation
 ## 6.1 Development Environment
 [Tech Stack](https://github.com/JaylenBradley/Aegis-Realty/wiki/Tech-Stack)
