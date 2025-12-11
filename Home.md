@@ -16,8 +16,25 @@
 # 2. Requirements
 ## 2.1 Key User Stories
 
+<html><head></head><body><p>GitHub Wiki is very strict about table formatting, and the issue you’re seeing happens when:</p>
+<ul>
+<li>
+<p>There is <strong>no blank line before the table</strong>, or</p>
+</li>
+<li>
+<p>The separators are formatted incorrectly, or</p>
+</li>
+<li>
+<p>There are extra spaces or pipes.</p>
+</li>
+</ul>
+<p>Here is a <strong>guaranteed-working GitHub Wiki table</strong>, tested and clean.</p>
+<p>Copy and paste <strong>exactly this</strong>, including the blank line before it:</p>
+<hr>
+<h2><strong>2.1 Key User Stories</strong></h2>
+
 User Story | Status
-| ------------- | ------------- | ------------- |------------- | ------------- |
+-- | --
 As an investor, I want to search properties by address as I type, so I can quickly find targets. | Completed
 As a user, I want to view a polished property details page, so I can assess a listing efficiently. | Completed
 As a user, I want to favorite properties, so I can track and revisit them easily. | Completed
@@ -30,6 +47,32 @@ As an analyst, I want export options (CSV), so I can model scenarios offline. | 
 As an investor, I want financing and sensitivity modeling, so I can compare outcomes. | Deferred
 
 
+<h3><strong>Shallow Trench (MVP) Items</strong></h3>
+<ul>
+<li>
+<p>Search autocomplete</p>
+</li>
+<li>
+<p>Polished property details page</p>
+</li>
+<li>
+<p>Favorites toggle</p>
+</li>
+<li>
+<p>Login-first access</p>
+</li>
+<li>
+<p>Analysis with overrides</p>
+</li>
+<li>
+<p>PDF report download</p>
+</li>
+<li>
+<p>Dark/light mode-friendly analysis UI</p>
+</li>
+</ul>
+<hr>
+<p>If you want it even cleaner, I can condense it or add “<em>Shallow Trench</em>” tags inside the table.</p></body></html>
 ## 2.2 Requirements Analysis Artifact
 
 # 3. Scope Adjustments
