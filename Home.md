@@ -26,6 +26,8 @@ We initially had two parts to our project, property analysis and property manage
 # 5. Design
 ## 5.1 Design Narrative
 
+Our original design included both property analysis and a full property management system, but as development progressed we narrowed the scope to focus on the analysis features we could complete well. The updated design diagram reflects this shift by showing a streamlined flow where users search for a property, the system validates the address, gathers data from the RentCast API, and then generates market comparisons, trend predictions, and investment insights. The management tools that appeared in the first design now appear only as future extensions. This final design is simpler, more realistic, and better aligned with the core functionality we were able to build this semester.
+
 ## 5.2 Design Diagram
 
 [Aegis Realty.pdf](https://github.com/user-attachments/files/24092878/Aegis.Realty.pdf)
