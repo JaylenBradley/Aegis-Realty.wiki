@@ -16,9 +16,8 @@
 # 2. Requirements
 ## 2.1 Key User Stories
 
-<html><head></head><body>
 User Story | Status
--- | --
+| ------------- | ------------- | ------------- |------------- | ------------- |
 As an investor, I want to search properties by address as I type, so I can quickly find targets. | Completed
 As a user, I want to view a polished property details page, so I can assess a listing efficiently. | Completed
 As a user, I want to favorite properties, so I can track and revisit them easily. | Completed
@@ -29,8 +28,6 @@ As an investor, I want dark/light mode-friendly analysis UI, so it is readable i
 As a user, I want a dedicated Favorites page, so I can browse my saved properties. | Deferred
 As an analyst, I want export options (CSV), so I can model scenarios offline. | Deferred
 As an investor, I want financing and sensitivity modeling, so I can compare outcomes. | Deferred
-
-</body></html>
 
 
 ## 2.2 Requirements Analysis Artifact
