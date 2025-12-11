@@ -56,8 +56,6 @@ As an investor, I want financing and sensitivity modeling, so I can compare outc
 <li>
 <p>Dark/light mode-friendly analysis UI</p>
 </li>
-</ul>
-<hr>
 
 
 ## 2.2 Requirements Analysis Artifact
