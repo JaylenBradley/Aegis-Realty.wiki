@@ -60,6 +60,9 @@ As an investor, I want financing and sensitivity modeling, so I can compare outc
 
 ## 2.2 Requirements Analysis Artifact
 
+[Aegis Realty Presentation Release 1.pdf](https://github.com/user-attachments/files/24094173/Aegis.Realty.Presentation.Release.1.pdf)
+
+
 # 3. Scope Adjustments
 We initially had two parts to our project, property analysis and property management. While we were on track to complete and implement both features, we felt that it was better to focus our efforts on just the property analysis feature (our shallow trench). This slight shift in our scope allowed us to produce a better project without feeling overly stressed or burnt out
 
